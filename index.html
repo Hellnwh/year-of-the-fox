@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b1220%27/%3E%3Cpath d=%27M6 7l6 6h8l6-6-2 12-8 7-8-7z%27 fill=%27%23e8873a%27/%3E%3Cpath d=%27M11 19l5 5 5-5-5 2z%27 fill=%27%23f3e9d6%27/%3E%3C/svg%3E">
+<title>The Year of the Fox · a wildlife game you play in the browser</title>
+<meta name="description" content="Live a fox's life from cub to parent across four seasons in a living wild world. Free to play in your browser, nothing to install.">
+<meta property="og:title" content="The Year of the Fox">
+<meta property="og:description" content="Live a fox's life from cub to parent across four seasons in a living wild world. Free in your browser.">
+<meta property="og:image" content="img/winter.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--night:#0b1220;--deep:#111a2c;--ink:#f3e9d6;--soft:#b9c0cf;--gold:#ffd58a;--ember:#e8873a;--line:rgba(255,213,138,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:600;color:var(--gold);margin:0;line-height:1.05}
+a{color:var(--gold)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;background:#060a12 url(img/winter.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,32,.62) 0%,rgba(11,18,32,.25) 55%,transparent 80%),linear-gradient(180deg,rgba(11,18,32,.1) 0%,rgba(11,18,32,.3) 50%,rgba(11,18,32,.95) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:54px}
+h1{font-size:clamp(44px,8vw,92px);text-shadow:0 2px 30px rgba(0,0,0,.7)}
+.tag{font:italic 400 clamp(18px,2.4vw,24px)/1.4 Georgia,serif;margin:10px 0 26px;max-width:34ch;text-shadow:0 1px 14px rgba(0,0,0,.8)}
+.play{display:inline-block;background:var(--gold);color:#201405;font-weight:700;font-size:19px;text-decoration:none;padding:15px 34px;border-radius:999px;box-shadow:0 8px 30px rgba(232,135,58,.35);transition:transform .15s,box-shadow .15s}
+.play:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(232,135,58,.5)}
+.play:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.free{display:block;margin-top:14px;color:var(--soft);font-size:15px}
+section{padding:70px 0}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:20px}
+.lead{font-size:19px;max-width:62ch;color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin-top:34px}
+.three h3{font:italic 600 22px/1.2 Georgia,serif;color:var(--gold);margin:0 0 6px}
+.three p{margin:0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:var(--deep)}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font:italic 16px Georgia,serif;background:linear-gradient(180deg,transparent,rgba(6,10,18,.85))}
+table{border-collapse:collapse;width:100%;max-width:640px}
+td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;color:var(--gold);font-weight:600}
+kbd{font:600 14px ui-monospace,Menlo,Consolas,monospace;background:var(--deep);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:2px 7px;margin-right:3px;color:var(--ink)}
+.note{color:var(--soft);font-size:15px;margin-top:18px}
+.again{text-align:center}
+footer{padding:34px 0 46px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer p{margin:4px 0}
+footer strong{color:var(--ink);font-weight:600}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>The Year of the Fox</h1>
+    <p class="tag">One cub, four seasons, from snow to snow.</p>
+    <a class="play" href="play/">Play now</a>
+    <span class="free">Free. Runs in your browser. Nothing to install.</span>
+  </div>
+</header>
+<main>
+<section>
+  <div class="wrap">
+    <h2>A whole life, lived wild</h2>
+    <p class="lead">You begin as an eight-week-old fox cub, alone at the den. Find food, grow, and keep out of the way of eagles, wolves and bears. As spring turns to summer, autumn and winter, you learn to hunt, dig a den of your own, find a mate and raise a litter.</p>
+    <div class="three">
+      <div><h3>A living world</h3><p>Herds graze and shelter from rain, predators hunt, rivers rise and fall. Every animal keeps to its own habits, whether you are watching or not.</p></div>
+      <div><h3>Small wonders</h3><p>Fireflies on summer nights, shooting stars, a rainbow when the rain moves off, leaves coming down in autumn, and a field guide that fills in as you meet each animal.</p></div>
+      <div><h3>Further lands</h3><p>Survive long enough and you unlock the arctic fox of the tundra and the bat-eared fox of the Serengeti, each with its own land and its own neighbours.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>From the game</h2>
+    <div class="shots">
+      <figure><img src="img/lake.jpg" alt="A red fox standing at the edge of a blue lake in spring" loading="lazy" width="1280" height="720"><figcaption>Spring at the lake</figcaption></figure>
+      <figure><img src="img/fireflies.jpg" alt="A fox in long grass at night with fireflies glowing around it" loading="lazy" width="1280" height="720"><figcaption>Fireflies on a summer night</figcaption></figure>
+      <figure><img src="img/autumn.jpg" alt="A fox watching a herd of bison under red autumn trees" loading="lazy" width="1920" height="1080"><figcaption>Bison in autumn</figcaption></figure>
+      <figure><img src="img/rainbow.jpg" alt="A fox curled up in a meadow under a rainbow at sunset" loading="lazy" width="1280" height="720"><figcaption>After the rain</figcaption></figure>
+      <figure><img src="img/serengeti.jpg" alt="A bat-eared fox in golden grass with elephants on the ridge above" loading="lazy" width="1920" height="1080"><figcaption>The Serengeti</figcaption></figure>
+      <figure><img src="img/arctic.jpg" alt="A white arctic fox in snow near a herd of woolly mammoths" loading="lazy" width="1280" height="720"><figcaption>The Arctic tundra</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to play</h2>
+    <table>
+      <tr><td>Walk</td><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or the arrow keys</td></tr>
+      <tr><td>Look around</td><td>Click the game, then move the mouse</td></tr>
+      <tr><td>Sniff for food</td><td><kbd>Q</kbd></td></tr>
+      <tr><td>Eat</td><td><kbd>E</kbd></td></tr>
+      <tr><td>Drink</td><td><kbd>E</kbd> at the water's edge</td></tr>
+      <tr><td>Creep</td><td>Hold <kbd>C</kbd></td></tr>
+      <tr><td>Pounce and bite</td><td>Click</td></tr>
+      <tr><td>Run, jump</td><td><kbd>Shift</kbd>, <kbd>Space</kbd></td></tr>
+      <tr><td>Map, menu</td><td><kbd>M</kbd>, <kbd>Esc</kbd></td></tr>
+    </table>
+    <p class="note">Best on a computer with a keyboard and mouse. Your fox is saved in this browser, so you can come back to it.</p>
+  </div>
+</section>
+<section class="again">
+  <div class="wrap">
+    <h2>The den is waiting</h2>
+    <p class="lead" style="margin:0 auto 26px">It takes a few seconds to load, and then you are a cub in the grass.</p>
+    <a class="play" href="play/">Play now</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Created by Takeshie.</strong> Built with Claude. © 2026 Rishie. All rights reserved.</p>
+    <p>Wolf, deer and stag models by Quaternius (CC0). Sounds from Pixabay: PWLPL, DRAGON-STUDIO, freesound_community, Universfield, Eryliaa, CapaholiczSFX.</p>
+  </div>
+</footer>
+</body>
+</html>
